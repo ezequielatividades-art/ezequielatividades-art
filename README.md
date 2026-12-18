@@ -1,6 +1,6 @@
-![Ezequiel Moreira — Gestor de operações que demonstra com dados e tecnologia](assets-svg/capa-perfil.svg)
+![Gestão, dados e tecnologia](assets-svg/capa-perfil.svg)
 
-# Ezequiel Moreira
+#
 
 **Advisory | Operações de Negócios | Melhoria de Processos | Gestão de Performance | Análise de Dados | Business Intelligence | Compliance | Experiência do Cliente.**
 
