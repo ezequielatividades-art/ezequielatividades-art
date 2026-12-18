@@ -2,7 +2,7 @@
 
 # Ezequiel Moreira
 
-**Gestor de operações que demonstra com dados e tecnologia.**
+**Advisory | Operações de Negócios | Melhoria de Processos | Gestão de Performance | Análise de Dados | Business Intelligence | Compliance | Experiência do Cliente.**
 
 Trajetória em operações, gestão administrativa e de pessoas, processos, CX, qualidade, facilities e BI. Não sou desenvolvedor — uso dados e tecnologia como ferramenta de gestão, e este perfil mostra isso com projetos que dá para abrir, conferir e reproduzir.
 
